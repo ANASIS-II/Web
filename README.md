@@ -1,2 +1,2 @@
 # Web
-<a href="https://anasis-ii.github.io/Web">Web</a>
+<a href="https://anasis-ii.github.io/Web/index.html">Web</a>
