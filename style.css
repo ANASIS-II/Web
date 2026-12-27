@@ -8,7 +8,7 @@ h1{
 #flexbox{
     display: flex;
     flex-direction: row;
-    flex-wrap: wrap;
+    flex-wrap: wrap-reverse;
     justify-content: center;
     margin: 10px;
 }
