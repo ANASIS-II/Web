@@ -10,4 +10,5 @@ abbr{
 #video{
     width: min(80vw, 50vh);
     aspect-ratio: 16 / 9;
+    margin: 10px;
 }
