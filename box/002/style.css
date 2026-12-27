@@ -7,3 +7,7 @@
 abbr{
     background-color: skyblue;
 }
+#video{
+    width: min(80vw, 25vh);
+    aspect-ratio: 16 / 9;
+}
