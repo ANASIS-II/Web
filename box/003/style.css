@@ -8,4 +8,6 @@ body{
 a{
     padding: 8px;
     background-color: #ff0033;
+    color: white;
+    border-radius: 8px;
 }
