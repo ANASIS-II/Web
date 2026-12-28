@@ -5,3 +5,7 @@ body{
     color: white;
     text-align: center;
 }
+a{
+    padding: 8px;
+    background-color: #ff0033;
+}
